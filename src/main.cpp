@@ -40,7 +40,7 @@ $on_mod(Loaded) {
         int dir = key == KEY_A ? 0 : key == KEY_D ? 1 : key == KEY_W ? 2 : key == KEY_S ? 3 : -1;
         if (dir < 0 || data.action == KeyboardInputData::Action::Release) return ListenerResult::Propagate;
         // Shift is fine, Ctrl/Alt shortcuts behave as usual.
-        if (data.modifiers & (KeyboardModifier::Control | KeyboardModifier::Alt | KeyboardModifier::Super)) {
+        if (data.modifiers.value & (KeyboardModifier::Control | KeyboardModifier::Alt | KeyboardModifier::Super)) {
             return ListenerResult::Propagate;
         }
 
