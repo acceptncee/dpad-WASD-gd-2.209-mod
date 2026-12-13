@@ -1,0 +1,9 @@
+{
+    "geode": "6.1.0",
+    "gd": { "win": "2.2091" },
+    "version": "v1.0.0",
+    "id": "cry.dpad-wasd",
+    "name": "D-Pad WASD",
+    "developer": "cry",
+    "description": "WASD and Shift+WASD move by the step size you selected."
+}
